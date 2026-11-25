@@ -31384,7 +31384,42 @@
       "transliteration": "din STEM-me be-RO-li-ger mig, SELV nAR yej stRES-ser",
       "category": "Love",
       "generated_at": "2026-11-24T23:23:09.762366"
+    },
+    {
+      "english": "Just start, then figure it out.",
+      "danish": "Bare begynd, så finder du ud af det.",
+      "transliteration": "Bahre begyn d, sa finder du ud af det",
+      "category": "Success",
+      "generated_at": "2026-11-25T22:55:40.220262"
+    },
+    {
+      "english": "You’ve got this, one step at a time.",
+      "danish": "Du klarer det, ét skridt ad gangen.",
+      "transliteration": "Du klarer det, et skridt ad gangen",
+      "category": "Success",
+      "generated_at": "2026-11-25T22:55:40.220275"
+    },
+    {
+      "english": "Do it now, worry later.",
+      "danish": "Gør det nu, bekymr dig senere.",
+      "transliteration": "Gør det nu, bekymr dig senere",
+      "category": "Success",
+      "generated_at": "2026-11-25T22:55:40.220277"
+    },
+    {
+      "english": "Small progress is still progress.",
+      "danish": "Lille fremskridt er stadig fremskridt.",
+      "transliteration": "Lille fremskridt er stadig fremskridt",
+      "category": "Success",
+      "generated_at": "2026-11-25T22:55:40.220278"
+    },
+    {
+      "english": "Finish the easy part first.",
+      "danish": "Færdiggør den nemme del først.",
+      "transliteration": "Ferdiggør den nemme del først",
+      "category": "Success",
+      "generated_at": "2026-11-25T22:55:40.220280"
     }
   ],
-  "last_updated": "2026-11-24T23:23:09.762368"
+  "last_updated": "2026-11-25T22:55:40.220282"
 }
