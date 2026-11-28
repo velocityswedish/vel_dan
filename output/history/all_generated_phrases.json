@@ -31517,7 +31517,28 @@
       "transliteration": "Kan du gen-tæéj’ de t, tak",
       "category": "School",
       "generated_at": "2026-11-28T07:34:31.316490"
+    },
+    {
+      "english": "Hi, I'm looking for shoes today.",
+      "danish": "Hej, jeg leder efter sko i dag.",
+      "transliteration": "Hej, jeg leder efter skoi dag.",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T16:49:06.181533"
+    },
+    {
+      "english": "Do you have this in black?",
+      "danish": "Har I det i sort?",
+      "transliteration": "Har I det i sort?",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T16:49:06.181544"
+    },
+    {
+      "english": "How much does this cost, please?",
+      "danish": "Hvad koster den her, siger du?",
+      "transliteration": "Hva’ koster den her, siger du?",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T16:49:06.181546"
     }
   ],
-  "last_updated": "2026-11-28T07:34:31.316492"
+  "last_updated": "2026-11-28T16:49:06.181548"
 }
