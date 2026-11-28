@@ -31538,7 +31538,28 @@
       "transliteration": "Hva’ koster den her, siger du?",
       "category": "Shopping",
       "generated_at": "2026-11-28T16:49:06.181546"
+    },
+    {
+      "english": "Even if I’m scared, I go.",
+      "danish": "Selv når jeg er bange, så går jeg.",
+      "transliteration": "Selv når jeg er bange, så går jæɡ",
+      "category": "Courage",
+      "generated_at": "2026-11-28T22:29:23.281019"
+    },
+    {
+      "english": "I ask anyway, and I handle it.",
+      "danish": "Jeg spørger bare, og så klarer jeg den.",
+      "transliteration": "Jeg spørger bare, og så klarer jeg den",
+      "category": "Courage",
+      "generated_at": "2026-11-28T22:29:23.281032"
+    },
+    {
+      "english": "I take one step, then another.",
+      "danish": "Jeg tager ét skridt, så et til.",
+      "transliteration": "Jeg tager et skridt, så et til",
+      "category": "Courage",
+      "generated_at": "2026-11-28T22:29:23.281034"
     }
   ],
-  "last_updated": "2026-11-28T16:49:06.181548"
+  "last_updated": "2026-11-28T22:29:23.281036"
 }
