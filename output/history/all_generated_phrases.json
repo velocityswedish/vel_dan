@@ -31580,7 +31580,28 @@
       "transliteration": "Gohmorn, hav en rallige god dag",
       "category": "Greetings",
       "generated_at": "2026-11-29T07:08:57.027048"
+    },
+    {
+      "english": "Hi, I’d like a table for two.",
+      "danish": "Hej, jeg vil gerne have bord til to.",
+      "transliteration": "Hej, jeg vil gerne have bord til to",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:54:43.856529"
+    },
+    {
+      "english": "Do you have a free table now?",
+      "danish": "Har I et ledigt bord nu?",
+      "transliteration": "Har I et ledigt bord nu",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:54:43.856545"
+    },
+    {
+      "english": "Can we see the menu, please?",
+      "danish": "Må vi se menukortet, tak?",
+      "transliteration": "Må vi se menukortet, tak",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:54:43.856547"
     }
   ],
-  "last_updated": "2026-11-29T07:08:57.027050"
+  "last_updated": "2026-11-29T16:54:43.856549"
 }
