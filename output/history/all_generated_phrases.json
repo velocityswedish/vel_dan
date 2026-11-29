@@ -31559,7 +31559,28 @@
       "transliteration": "Jeg tager et skridt, så et til",
       "category": "Courage",
       "generated_at": "2026-11-28T22:29:23.281034"
+    },
+    {
+      "english": "Hi, how are you doing?",
+      "danish": "Hej, hvordan går det?",
+      "transliteration": "Hey, hvordan gær de’?",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T07:08:57.027033"
+    },
+    {
+      "english": "Hey there, good to see you.",
+      "danish": "Hej, hvor er det dejligt at se dig.",
+      "transliteration": "Hey, hvor er det dejligt at se dig",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T07:08:57.027046"
+    },
+    {
+      "english": "Good morning, have a nice day.",
+      "danish": "Godmorgen, hav en rigtig god dag.",
+      "transliteration": "Gohmorn, hav en rallige god dag",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T07:08:57.027048"
     }
   ],
-  "last_updated": "2026-11-28T22:29:23.281036"
+  "last_updated": "2026-11-29T07:08:57.027050"
 }
