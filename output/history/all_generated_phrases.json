@@ -31622,7 +31622,28 @@
       "transliteration": "Snak det igennem, også med dig sejl'v",
       "category": "Creativity",
       "generated_at": "2026-11-29T22:39:41.634496"
+    },
+    {
+      "english": "I’m so happy right now.",
+      "danish": "Jeg er virkelig glad lige nu.",
+      "transliteration": "Jai er virkelig glad li-ge nu",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T07:57:15.913258"
+    },
+    {
+      "english": "I feel calm and relaxed.",
+      "danish": "Jeg føler mig helt rolig.",
+      "transliteration": "Jai føl-er mig helt ro-lig",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T07:57:15.913271"
+    },
+    {
+      "english": "I’m nervous about tomorrow.",
+      "danish": "Jeg er lidt nervøs for i morgen.",
+      "transliteration": "Jai er lidt ne-vryøs for i mor-gen",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T07:57:15.913273"
     }
   ],
-  "last_updated": "2026-11-29T22:39:41.634498"
+  "last_updated": "2026-11-30T07:57:15.913275"
 }
