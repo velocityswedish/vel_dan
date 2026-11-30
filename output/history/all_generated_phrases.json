@@ -31643,7 +31643,28 @@
       "transliteration": "Jai er lidt ne-vryøs for i mor-gen",
       "category": "Emotions",
       "generated_at": "2026-11-30T07:57:15.913273"
+    },
+    {
+      "english": "Thanks, I can breathe easy today.",
+      "danish": "Tak, i dag kan jeg trække vejret nemt.",
+      "transliteration": "Tahk, ee dah ka’n jeh traekkke vejrret nemt",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:16:35.304466"
+    },
+    {
+      "english": "I’m thankful for this soft rain.",
+      "danish": "Jeg er taknemmelig for den her stille regn.",
+      "transliteration": "Yeh er taknemmelig for deh her stille rejn",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:16:35.304478"
+    },
+    {
+      "english": "Thank you for the fresh air outside.",
+      "danish": "Tak for den friske luft udenfor.",
+      "transliteration": "Tah for deh friske luht udenfor",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:16:35.304480"
     }
   ],
-  "last_updated": "2026-11-30T07:57:15.913275"
+  "last_updated": "2026-11-30T21:16:35.304482"
 }
