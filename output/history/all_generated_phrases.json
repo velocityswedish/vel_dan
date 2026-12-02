@@ -31748,7 +31748,28 @@
       "transliteration": "Vi tager afsted klokken syv.",
       "category": "Time",
       "generated_at": "2026-12-02T13:58:29.682291"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "danish": "Hej, hvordan går det i dag?",
+      "transliteration": "Hej, hvordan går det i dag?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T21:23:50.778127"
+    },
+    {
+      "english": "Not too bad, and you?",
+      "danish": "Det går egentlig fint, og dig?",
+      "transliteration": "Det går egentlig fint, og dig?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T21:23:50.778139"
+    },
+    {
+      "english": "Nice weather, isn’t it?",
+      "danish": "Det vejr er virkelig dejligt, ikke?",
+      "transliteration": "Det vejr er virkelig dejligt, ikke?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T21:23:50.778141"
     }
   ],
-  "last_updated": "2026-12-02T13:58:29.682294"
+  "last_updated": "2026-12-02T21:23:50.778142"
 }
