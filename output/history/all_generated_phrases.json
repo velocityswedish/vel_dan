@@ -31727,7 +31727,28 @@
       "transliteration": "Yeh børs-ter ten-ner og vask-er mig",
       "category": "Daily Routine",
       "generated_at": "2026-12-02T05:42:59.187904"
+    },
+    {
+      "english": "What time is it right now?",
+      "danish": "Hvad er klokken lige nu?",
+      "transliteration": "Vav er klokken lii nu?",
+      "category": "Time",
+      "generated_at": "2026-12-02T13:58:29.682267"
+    },
+    {
+      "english": "It’s quarter past six.",
+      "danish": "Den er seks kvarter over.",
+      "transliteration": "Den er seks kvarter over.",
+      "category": "Time",
+      "generated_at": "2026-12-02T13:58:29.682290"
+    },
+    {
+      "english": "We’ll leave at seven.",
+      "danish": "Vi tager afsted klokken syv.",
+      "transliteration": "Vi tager afsted klokken syv.",
+      "category": "Time",
+      "generated_at": "2026-12-02T13:58:29.682291"
     }
   ],
-  "last_updated": "2026-12-02T05:42:59.187906"
+  "last_updated": "2026-12-02T13:58:29.682294"
 }
