@@ -31706,7 +31706,28 @@
       "transliteration": "Du har virkelig en rolig energi",
       "category": "Compliments",
       "generated_at": "2026-12-01T16:12:13.764260"
+    },
+    {
+      "english": "I wake up at seven every day.",
+      "danish": "Jeg vågner klokken syv hver dag.",
+      "transliteration": "Yeh vogn-er klokken syv hver dag",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T05:42:59.187890"
+    },
+    {
+      "english": "I check my phone right away.",
+      "danish": "Jeg tjekker min telefon med det samme.",
+      "transliteration": "Yeh tyek-ker min te-le-fon me’ det sam-me",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T05:42:59.187902"
+    },
+    {
+      "english": "I brush my teeth and wash up.",
+      "danish": "Jeg børster tænder og vasker mig.",
+      "transliteration": "Yeh børs-ter ten-ner og vask-er mig",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T05:42:59.187904"
     }
   ],
-  "last_updated": "2026-12-01T16:12:13.764262"
+  "last_updated": "2026-12-02T05:42:59.187906"
 }
