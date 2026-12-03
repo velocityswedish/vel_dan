@@ -31790,7 +31790,28 @@
       "transliteration": "Jeg trækker vejret ind, og slipper",
       "category": "Happiness",
       "generated_at": "2026-12-03T10:09:16.272176"
+    },
+    {
+      "english": "When I wake up, I say hi.",
+      "danish": "Når jeg vågner, siger jeg hej.",
+      "transliteration": "Nååår je vokr, sayer je hej",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T18:04:03.722027"
+    },
+    {
+      "english": "I start my day with one Danish word.",
+      "danish": "Jeg starter dagen med ét dansk ord.",
+      "transliteration": "Je staarter dagen med eet dansk ord",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T18:04:03.722043"
+    },
+    {
+      "english": "Before I eat, I ask for it.",
+      "danish": "Før jeg spiser, spørger jeg lige.",
+      "transliteration": "Før je spiser, spørger je lige",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T18:04:03.722044"
     }
   ],
-  "last_updated": "2026-12-03T10:09:16.272178"
+  "last_updated": "2026-12-03T18:04:03.722046"
 }
