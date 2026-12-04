@@ -31811,7 +31811,28 @@
       "transliteration": "Før je spiser, spørger je lige",
       "category": "Purpose",
       "generated_at": "2026-12-03T18:04:03.722044"
+    },
+    {
+      "english": "Go straight, then turn left here.",
+      "danish": "Gå ligeud, og drej så til venstre.",
+      "transliteration": "Gå lig-eud, og drej så te venstre",
+      "category": "Directions",
+      "generated_at": "2026-12-04T00:57:35.033457"
+    },
+    {
+      "english": "Take the next right, please.",
+      "danish": "Tag næste sving til højre, tak.",
+      "transliteration": "Tag næste sving te højre, tak",
+      "category": "Directions",
+      "generated_at": "2026-12-04T00:57:35.033470"
+    },
+    {
+      "english": "Walk two blocks, then stop.",
+      "danish": "Gå to blokke, og stop så.",
+      "transliteration": "Gå to blokke, og stop så",
+      "category": "Directions",
+      "generated_at": "2026-12-04T00:57:35.033472"
     }
   ],
-  "last_updated": "2026-12-03T18:04:03.722046"
+  "last_updated": "2026-12-04T00:57:35.033474"
 }
