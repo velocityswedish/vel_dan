@@ -31832,7 +31832,28 @@
       "transliteration": "Gå to blokke, og stop så",
       "category": "Directions",
       "generated_at": "2026-12-04T00:57:35.033472"
+    },
+    {
+      "english": "Hi! How are you today?",
+      "danish": "Hej! Hvordan har du det i dag?",
+      "transliteration": "Hej, hvordan har du det i dag?",
+      "category": "Introductions",
+      "generated_at": "2026-12-04T16:54:36.893812"
+    },
+    {
+      "english": "Nice to meet you, by the way.",
+      "danish": "Rart at møde dig, forresten.",
+      "transliteration": "Rart at møde dig, forresten",
+      "category": "Introductions",
+      "generated_at": "2026-12-04T16:54:36.893829"
+    },
+    {
+      "english": "I’m from London, actually.",
+      "danish": "Jeg er faktisk fra London.",
+      "transliteration": "Jeg er faktisk fra London",
+      "category": "Introductions",
+      "generated_at": "2026-12-04T16:54:36.893831"
     }
   ],
-  "last_updated": "2026-12-04T00:57:35.033474"
+  "last_updated": "2026-12-04T16:54:36.893833"
 }
