@@ -31853,7 +31853,28 @@
       "transliteration": "Jeg er faktisk fra London",
       "category": "Introductions",
       "generated_at": "2026-12-04T16:54:36.893831"
+    },
+    {
+      "english": "I’m hungry, can we eat now?",
+      "danish": "Jeg er sulten, kan vi spise nu?",
+      "transliteration": "Yeg er sulten, kan vi spise nu?",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:10:19.217038"
+    },
+    {
+      "english": "Do you want some bread?",
+      "danish": "Vil du have noget brød?",
+      "transliteration": "Vil du have noget brød?",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:10:19.217050"
+    },
+    {
+      "english": "I’ll have the chicken, please.",
+      "danish": "Jeg tager kylling, tak.",
+      "transliteration": "Yeh tager kylling, tak.",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:10:19.217052"
     }
   ],
-  "last_updated": "2026-12-04T16:54:36.893833"
+  "last_updated": "2026-12-04T23:10:19.217054"
 }
