@@ -31916,7 +31916,28 @@
       "transliteration": "Løsn kæben, og træk vejret roligt.",
       "category": "Balance",
       "generated_at": "2026-12-05T17:05:20.485563"
+    },
+    {
+      "english": "I choose hope, even if it’s messy.",
+      "danish": "Jeg vælger håbet, selv når det er rodet.",
+      "transliteration": "Ya vælger håbet, seel når det er rodut",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:41:51.753439"
+    },
+    {
+      "english": "Hope shows up when I slow down.",
+      "danish": "Håbet dukker op, når jeg sænker farten.",
+      "transliteration": "Haobet duks-ner op, når ya sænker farten",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:41:51.753451"
+    },
+    {
+      "english": "When I get stuck, hope nudges me.",
+      "danish": "Når jeg går i stå, skubber håbet.",
+      "transliteration": "Når ya går i stå, skubber haobet",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:41:51.753453"
     }
   ],
-  "last_updated": "2026-12-05T17:05:20.485565"
+  "last_updated": "2026-12-05T22:41:51.753455"
 }
