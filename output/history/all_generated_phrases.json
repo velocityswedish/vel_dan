@@ -31874,7 +31874,28 @@
       "transliteration": "Yeh tager kylling, tak.",
       "category": "Food",
       "generated_at": "2026-12-04T23:10:19.217052"
+    },
+    {
+      "english": "Just give it a moment, please.",
+      "danish": "Giv det lige et øjeblik, tak.",
+      "transliteration": "Giv de’ lige et øjeblik, tak",
+      "category": "Patience",
+      "generated_at": "2026-12-05T07:28:21.397897"
+    },
+    {
+      "english": "It’ll sort itself out, stay cool.",
+      "danish": "Det løser sig nok, bare vær rolig.",
+      "transliteration": "Det løser sig nok, bare vær rolig",
+      "category": "Patience",
+      "generated_at": "2026-12-05T07:28:21.397912"
+    },
+    {
+      "english": "Don’t rush, it takes time.",
+      "danish": "Hast ikke, det tager sin tid.",
+      "transliteration": "Hast ikke, det tager sin tid",
+      "category": "Patience",
+      "generated_at": "2026-12-05T07:28:21.397913"
     }
   ],
-  "last_updated": "2026-12-04T23:10:19.217054"
+  "last_updated": "2026-12-05T07:28:21.397914"
 }
