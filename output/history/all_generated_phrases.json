@@ -31937,7 +31937,28 @@
       "transliteration": "Når ya går i stå, skubber haobet",
       "category": "Hope",
       "generated_at": "2026-12-05T22:41:51.753453"
+    },
+    {
+      "english": "Sorry, I didn’t mean to.",
+      "danish": "Undskyld, det mente jeg ikke.",
+      "transliteration": "Undskuld, det mente je ikke",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T07:15:54.446819"
+    },
+    {
+      "english": "Sorry, that was my mistake.",
+      "danish": "Undskyld, det var min fejl.",
+      "transliteration": "Undskuld, det var min fej'l",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T07:15:54.446831"
+    },
+    {
+      "english": "I’m really sorry about that.",
+      "danish": "Jeg er virkelig ked af det.",
+      "transliteration": "Je er virkelig ked af det",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T07:15:54.446833"
     }
   ],
-  "last_updated": "2026-12-05T22:41:51.753455"
+  "last_updated": "2026-12-06T07:15:54.446835"
 }
