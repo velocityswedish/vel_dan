@@ -31979,7 +31979,28 @@
       "transliteration": "Lad os blive lidt længere saman.",
       "category": "Love",
       "generated_at": "2026-12-06T17:00:32.245854"
+    },
+    {
+      "english": "I have a headache, it's awful today.",
+      "danish": "Jeg har hovedpine, den er helt gal i dag.",
+      "transliteration": "Jei har hoofed-pi-ne, den er helt gaal i dag.",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:45:54.436171"
+    },
+    {
+      "english": "My throat hurts, I can barely swallow.",
+      "danish": "Min hals gør ondt, jeg kan næsten ikke synke.",
+      "transliteration": "Min hals gor ondt, je kan naesten ikke synke.",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:45:54.436186"
+    },
+    {
+      "english": "I feel dizzy, I need to sit down.",
+      "danish": "Jeg føler mig svimmel, jeg skal lige sætte mig.",
+      "transliteration": "Jei føler mig svimmel, je skal lige saette mig.",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:45:54.436187"
     }
   ],
-  "last_updated": "2026-12-06T17:00:32.245856"
+  "last_updated": "2026-12-06T22:45:54.436188"
 }
