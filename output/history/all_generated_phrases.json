@@ -32021,7 +32021,28 @@
       "transliteration": "Du gør det hele nemmere.",
       "category": "Friendship",
       "generated_at": "2026-12-07T07:50:47.722292"
+    },
+    {
+      "english": "Thank you, I really appreciate it.",
+      "danish": "Tak, jeg sætter virkelig pris på det.",
+      "transliteration": "Tak, je-sæt-ter vir-ke-lig pris på det",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T22:36:14.597845"
+    },
+    {
+      "english": "No worries, take your time.",
+      "danish": "Ingen stress, tag det roligt.",
+      "transliteration": "In-jen stress, tag det ro-ligt",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T22:36:14.597858"
+    },
+    {
+      "english": "That was helpful, thanks for doing it.",
+      "danish": "Det var hjælpsomt, tak for det.",
+      "transliteration": "Det var hjælpsom, tak for det",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T22:36:14.597860"
     }
   ],
-  "last_updated": "2026-12-07T07:50:47.722294"
+  "last_updated": "2026-12-07T22:36:14.597862"
 }
