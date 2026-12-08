@@ -32042,7 +32042,28 @@
       "transliteration": "Det var hjælpsom, tak for det",
       "category": "Kindness",
       "generated_at": "2026-12-07T22:36:14.597860"
+    },
+    {
+      "english": "Please write the answers here.",
+      "danish": "Skriv svarene her, tak.",
+      "transliteration": "Skriv svarene her, tak.",
+      "category": "School",
+      "generated_at": "2026-12-08T04:58:35.141198"
+    },
+    {
+      "english": "Stop talking now, please.",
+      "danish": "Hold op med at snakke nu, tak.",
+      "transliteration": "Hold op med at snakke nu, tak.",
+      "category": "School",
+      "generated_at": "2026-12-08T04:58:35.141209"
+    },
+    {
+      "english": "Listen carefully, this is important.",
+      "danish": "Lyt lige godt, det her er vigtigt.",
+      "transliteration": "Lyt lige godt, det her er vigtigt.",
+      "category": "School",
+      "generated_at": "2026-12-08T04:58:35.141212"
     }
   ],
-  "last_updated": "2026-12-07T22:36:14.597862"
+  "last_updated": "2026-12-08T04:58:35.141214"
 }
