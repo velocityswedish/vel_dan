@@ -32126,7 +32126,28 @@
       "transliteration": "Små skridt tæller, lige nu",
       "category": "Strength",
       "generated_at": "2026-12-09T01:49:46.140973"
+    },
+    {
+      "english": "Start with one small step, right now.",
+      "danish": "Start med ét lille skridt, lige nu.",
+      "transliteration": "Start med eet lille skridt, li-ge nu.",
+      "category": "Success",
+      "generated_at": "2026-12-09T11:03:29.938145"
+    },
+    {
+      "english": "Choose the easiest task, then go.",
+      "danish": "Vælg den nemmeste opgave, så går du.",
+      "transliteration": "Vaelg den nemmeste opgave, saa gaar du.",
+      "category": "Success",
+      "generated_at": "2026-12-09T11:03:29.938156"
+    },
+    {
+      "english": "Make it simple, then do it.",
+      "danish": "Gør det enkelt, så gør du det.",
+      "transliteration": "Goer det enkeelt, saa goer du det.",
+      "category": "Success",
+      "generated_at": "2026-12-09T11:03:29.938158"
     }
   ],
-  "last_updated": "2026-12-09T01:49:46.140975"
+  "last_updated": "2026-12-09T11:03:29.938160"
 }
