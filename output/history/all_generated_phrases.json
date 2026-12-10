@@ -32168,7 +32168,28 @@
       "transliteration": "Yeh slipper vreden, bare for i dag",
       "category": "Forgiveness",
       "generated_at": "2026-12-09T23:23:32.739851"
+    },
+    {
+      "english": "I can do this, step by step.",
+      "danish": "Jeg kan godt, lidt ad gangen.",
+      "transliteration": "Yehg kan goeth, lidt ad gangen.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T06:15:02.315416"
+    },
+    {
+      "english": "I’ll speak slowly, so it lands.",
+      "danish": "Jeg siger det langsomt, det virker.",
+      "transliteration": "Yehg siger det langsomt, det virker.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T06:15:02.315434"
+    },
+    {
+      "english": "It’s okay to ask, and try again.",
+      "danish": "Det er helt okay at spørge igen.",
+      "transliteration": "Det er helt okay at spørge igen.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T06:15:02.315438"
     }
   ],
-  "last_updated": "2026-12-09T23:23:32.739853"
+  "last_updated": "2026-12-10T06:15:02.315440"
 }
