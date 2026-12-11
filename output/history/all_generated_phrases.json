@@ -32231,7 +32231,28 @@
       "transliteration": "Jeg er oprigtigt taknemmelig",
       "category": "Emotions",
       "generated_at": "2026-12-11T01:27:59.531679"
+    },
+    {
+      "english": "Hello, what’s up with you today?",
+      "danish": "Hej, hvad sker der for dig i dag?",
+      "transliteration": "Hej, hvad sker der for dig i dag?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T08:01:46.515808"
+    },
+    {
+      "english": "Hi, how’s it going these days?",
+      "danish": "Hej, hvordan går det for tiden?",
+      "transliteration": "Hej, hvordan går det for tiden?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T08:01:46.515822"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "danish": "Hej, det er længe siden!",
+      "transliteration": "Hej, det er længe siden!",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T08:01:46.515823"
     }
   ],
-  "last_updated": "2026-12-11T01:27:59.531681"
+  "last_updated": "2026-12-11T08:01:46.515824"
 }
