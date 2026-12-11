@@ -32252,7 +32252,28 @@
       "transliteration": "Hej, det er længe siden!",
       "category": "Greetings",
       "generated_at": "2026-12-11T08:01:46.515823"
+    },
+    {
+      "english": "Try writing, then stop at halfway.",
+      "danish": "Skriv lidt, og stop halvvejs.",
+      "transliteration": "Skriv lidt, og stop halvvejs",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T14:53:55.997132"
+    },
+    {
+      "english": "Change the font in your head.",
+      "danish": "Skift skrifttype i hovedet.",
+      "transliteration": "Skift skrifttypei hovedet",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T14:53:55.997145"
+    },
+    {
+      "english": "Hum a tune, make it yours.",
+      "danish": "Hum en lille melodi, gør den til din.",
+      "transliteration": "Hum en lille melodi, gør den til din",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T14:53:55.997147"
     }
   ],
-  "last_updated": "2026-12-11T08:01:46.515824"
+  "last_updated": "2026-12-11T14:53:55.997149"
 }
