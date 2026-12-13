@@ -32336,7 +32336,28 @@
       "transliteration": "Yeh vææl-ger ven-lig-hed, og det fø-les rig-tigt",
       "category": "Joy",
       "generated_at": "2026-12-12T14:41:15.308244"
+    },
+    {
+      "english": "Hey, how are the kids?",
+      "danish": "Hej, hvordan går det med børnene?",
+      "transliteration": "Heej, hvordan goer det med børnene",
+      "category": "Family",
+      "generated_at": "2026-12-12T23:59:34.325260"
+    },
+    {
+      "english": "Come here, we’re having dinner.",
+      "danish": "Kom her, vi spiser aftensmad nu.",
+      "transliteration": "Kom her, vi spiser aftensmad nu",
+      "category": "Family",
+      "generated_at": "2026-12-12T23:59:34.325274"
+    },
+    {
+      "english": "Please, be nice to your brother.",
+      "danish": "Vær sød ved din bror, tak.",
+      "transliteration": "Vær sød ved din bror, tak",
+      "category": "Family",
+      "generated_at": "2026-12-12T23:59:34.325277"
     }
   ],
-  "last_updated": "2026-12-12T14:41:15.308246"
+  "last_updated": "2026-12-12T23:59:34.325279"
 }
