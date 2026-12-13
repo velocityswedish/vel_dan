@@ -32399,7 +32399,28 @@
       "transliteration": "Vil du have en lille eller mellem?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-13T13:11:55.330169"
+    },
+    {
+      "english": "I take a deep breath, and smile.",
+      "danish": "Jeg trækker vejret dybt, og smiler.",
+      "transliteration": "Ä trækker vejret dybt, og smiler",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T23:43:51.982702"
+    },
+    {
+      "english": "I drink water, and my head clears.",
+      "danish": "Jeg drikker vand, og hovedet falder til ro.",
+      "transliteration": "Jeg drikker vand, og hovede t falder til ro",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T23:43:51.982715"
+    },
+    {
+      "english": "A small chat lifts my whole mood.",
+      "danish": "En lille snak løfter mit humør.",
+      "transliteration": "En lille snak løfter mit hu-mør",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T23:43:51.982717"
     }
   ],
-  "last_updated": "2026-12-13T13:11:55.330170"
+  "last_updated": "2026-12-13T23:43:51.982719"
 }
