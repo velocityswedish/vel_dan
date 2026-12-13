@@ -32378,7 +32378,28 @@
       "transliteration": "Jeg forstår det ikke, kan du gen-tå-ge?",
       "category": "Work",
       "generated_at": "2026-12-13T06:23:33.500591"
+    },
+    {
+      "english": "Hi, what’s the special today?",
+      "danish": "Hej, hvad er dagens tilbud?",
+      "transliteration": "Hej, hva’ er dagens tilbud?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T13:11:55.330156"
+    },
+    {
+      "english": "Can I get a latte, please?",
+      "danish": "Kan jeg få en latte, tak?",
+      "transliteration": "Kan jeg få en latte, tak?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T13:11:55.330167"
+    },
+    {
+      "english": "Small or medium cup, please?",
+      "danish": "Vil du have en lille eller mellem?",
+      "transliteration": "Vil du have en lille eller mellem?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T13:11:55.330169"
     }
   ],
-  "last_updated": "2026-12-13T06:23:33.500593"
+  "last_updated": "2026-12-13T13:11:55.330170"
 }
