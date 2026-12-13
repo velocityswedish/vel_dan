@@ -32357,7 +32357,28 @@
       "transliteration": "Vær sød ved din bror, tak",
       "category": "Family",
       "generated_at": "2026-12-12T23:59:34.325277"
+    },
+    {
+      "english": "I’m a bit tired, sorry.",
+      "danish": "Jeg er lidt træt, undskyld.",
+      "transliteration": "Jeɡ er lit træt, unnskyld.",
+      "category": "Work",
+      "generated_at": "2026-12-13T06:23:33.500575"
+    },
+    {
+      "english": "Can you help me for a moment?",
+      "danish": "Kan du hjælpe mig et øjeblik?",
+      "transliteration": "Kan du hjælpe mig et øjeblik?",
+      "category": "Work",
+      "generated_at": "2026-12-13T06:23:33.500590"
+    },
+    {
+      "english": "I don’t understand, can you repeat?",
+      "danish": "Jeg forstår det ikke, kan du gentage?",
+      "transliteration": "Jeg forstår det ikke, kan du gen-tå-ge?",
+      "category": "Work",
+      "generated_at": "2026-12-13T06:23:33.500591"
     }
   ],
-  "last_updated": "2026-12-12T23:59:34.325279"
+  "last_updated": "2026-12-13T06:23:33.500593"
 }
