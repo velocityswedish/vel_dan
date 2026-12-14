@@ -32420,7 +32420,28 @@
       "transliteration": "En lille snak løfter mit hu-mør",
       "category": "Happiness",
       "generated_at": "2026-12-13T23:43:51.982717"
+    },
+    {
+      "english": "Hey, what are you up to?",
+      "danish": "Hey, hvad laver du lige nu?",
+      "transliteration": "Hej, hva’ laver du lige nu?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T06:22:04.758532"
+    },
+    {
+      "english": "Good to see you again, by the way.",
+      "danish": "Det var hyggeligt at se dig igen.",
+      "transliteration": "Det var hyggeligt at se dig igen.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T06:22:04.758549"
+    },
+    {
+      "english": "How’s your day going so far?",
+      "danish": "Hvordan går din dag indtil nu?",
+      "transliteration": "Hvordan går din dag indtil nu?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T06:22:04.758551"
     }
   ],
-  "last_updated": "2026-12-13T23:43:51.982719"
+  "last_updated": "2026-12-14T06:22:04.758552"
 }
