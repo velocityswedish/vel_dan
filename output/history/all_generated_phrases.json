@@ -32441,7 +32441,28 @@
       "transliteration": "Hvordan går din dag indtil nu?",
       "category": "Small Talk",
       "generated_at": "2026-12-14T06:22:04.758551"
+    },
+    {
+      "english": "I practice Danish, one easy sentence.",
+      "danish": "Jeg øver dansk, én nem sætning.",
+      "transliteration": "Yai øver dansk, en nem seh-tsning.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T13:52:41.816813"
+    },
+    {
+      "english": "I write down new words right now.",
+      "danish": "Jeg skriver nye ord ned nu.",
+      "transliteration": "Yai skri-ver nye ord ned no.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T13:52:41.816826"
+    },
+    {
+      "english": "Before work, I greet the day.",
+      "danish": "Før arbejde siger jeg godmorgen.",
+      "transliteration": "Før ar-bai-de siger yai go-mor-en.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T13:52:41.816828"
     }
   ],
-  "last_updated": "2026-12-14T06:22:04.758552"
+  "last_updated": "2026-12-14T13:52:41.816830"
 }
