@@ -32462,7 +32462,28 @@
       "transliteration": "Før ar-bai-de siger yai go-mor-en.",
       "category": "Purpose",
       "generated_at": "2026-12-14T13:52:41.816828"
+    },
+    {
+      "english": "Just wait, it fixes itself.",
+      "danish": "Vent bare, det ordner sig selv.",
+      "transliteration": "Vent baare, det ordner sig selv",
+      "category": "Patience",
+      "generated_at": "2026-12-15T04:58:35.902730"
+    },
+    {
+      "english": "Hold ud, det kommer i dag.",
+      "danish": "Hold ud, det kommer i dag.",
+      "transliteration": "Hold ud, det kommer i dag",
+      "category": "Patience",
+      "generated_at": "2026-12-15T04:58:35.902747"
+    },
+    {
+      "english": "Give it time, okay?",
+      "danish": "Giv det lige lidt tid, okay?",
+      "transliteration": "Giv det lige lidt tid, okai",
+      "category": "Patience",
+      "generated_at": "2026-12-15T04:58:35.902749"
     }
   ],
-  "last_updated": "2026-12-14T13:52:41.816830"
+  "last_updated": "2026-12-15T04:58:35.902753"
 }
