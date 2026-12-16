@@ -32588,7 +32588,28 @@
       "transliteration": "Solen er fremme, endelig",
       "category": "Weather",
       "generated_at": "2026-12-16T11:41:41.363818"
+    },
+    {
+      "english": "Sorry, I bumped into you.",
+      "danish": "Undskyld, jeg kom til at støde ind i dig.",
+      "transliteration": "Undskyld, jeg kom til at støde ind i dig",
+      "category": "Apologizing",
+      "generated_at": "2026-12-16T18:53:35.031535"
+    },
+    {
+      "english": "Sorry, I interrupted you.",
+      "danish": "Undskyld, jeg afbrød dig lige.",
+      "transliteration": "Undskyld, jeg afbrød dig lige",
+      "category": "Apologizing",
+      "generated_at": "2026-12-16T18:53:35.031549"
+    },
+    {
+      "english": "Sorry, I’m running late.",
+      "danish": "Undskyld, jeg kommer for sent.",
+      "transliteration": "Undskyld, jeg kommer for sent",
+      "category": "Apologizing",
+      "generated_at": "2026-12-16T18:53:35.031550"
     }
   ],
-  "last_updated": "2026-12-16T11:41:41.363820"
+  "last_updated": "2026-12-16T18:53:35.031552"
 }
