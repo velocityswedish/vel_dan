@@ -32567,7 +32567,28 @@
       "transliteration": "Je tek-ker ind, og går vi-de-re",
       "category": "Balance",
       "generated_at": "2026-12-16T07:42:37.649732"
+    },
+    {
+      "english": "It’s cloudy today, I think.",
+      "danish": "Det er overskyet i dag, tror jeg.",
+      "transliteration": "Det er overskyet i dag, tror jeg",
+      "category": "Weather",
+      "generated_at": "2026-12-16T11:41:41.363804"
+    },
+    {
+      "english": "Is it going to rain soon?",
+      "danish": "Kommer det til at regne snart?",
+      "transliteration": "Komer det til at regne snart",
+      "category": "Weather",
+      "generated_at": "2026-12-16T11:41:41.363816"
+    },
+    {
+      "english": "The sun is out, finally!",
+      "danish": "Solen er fremme, endelig!",
+      "transliteration": "Solen er fremme, endelig",
+      "category": "Weather",
+      "generated_at": "2026-12-16T11:41:41.363818"
     }
   ],
-  "last_updated": "2026-12-16T07:42:37.649734"
+  "last_updated": "2026-12-16T11:41:41.363820"
 }
