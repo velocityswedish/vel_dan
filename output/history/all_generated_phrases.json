@@ -32651,7 +32651,28 @@
       "transliteration": "Vent det er NUM-ber tre hva",
       "category": "Numbers",
       "generated_at": "2026-12-17T05:40:09.721538"
+    },
+    {
+      "english": "Thanks, I slept well and feel rested.",
+      "danish": "Tak, jeg sov godt og føler mig frisk.",
+      "transliteration": "Tak, jeg sov godt og føler mig frisk",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T15:02:17.725304"
+    },
+    {
+      "english": "I’m grateful for the warm sun today.",
+      "danish": "Jeg er taknemmelig for solen i dag.",
+      "transliteration": "Jeg er taknemmelig for solen i dag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T15:02:17.725318"
+    },
+    {
+      "english": "Thank you for friends who check in.",
+      "danish": "Tak for venner, der lige tjekker ind.",
+      "transliteration": "Tak for venner, der lige tjekker ind",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T15:02:17.725319"
     }
   ],
-  "last_updated": "2026-12-17T05:40:09.721540"
+  "last_updated": "2026-12-17T15:02:17.725321"
 }
