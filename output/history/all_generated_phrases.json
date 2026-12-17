@@ -32630,7 +32630,28 @@
       "transliteration": "Yai vil være din ynd-lings-person",
       "category": "Love",
       "generated_at": "2026-12-16T23:01:39.155664"
+    },
+    {
+      "english": "I’m at number one today.",
+      "danish": "Jeg er nummer ét i dag.",
+      "transliteration": "Jeh er NUM-ber et ee dahg",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T05:40:09.721522"
+    },
+    {
+      "english": "Give me two of those, please.",
+      "danish": "Giv mig to af dem, tak.",
+      "transliteration": "Giv mig toh af dem tak",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T05:40:09.721536"
+    },
+    {
+      "english": "Wait, it’s number three, right?",
+      "danish": "Vent, det er nummer tre, hva’?",
+      "transliteration": "Vent det er NUM-ber tre hva",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T05:40:09.721538"
     }
   ],
-  "last_updated": "2026-12-16T23:01:39.155665"
+  "last_updated": "2026-12-17T05:40:09.721540"
 }
