@@ -32714,7 +32714,28 @@
       "transliteration": "Vælg én ting, og gør den færdig.",
       "category": "Success",
       "generated_at": "2026-12-18T05:04:14.617139"
+    },
+    {
+      "english": "Go straight ahead, past the bakery.",
+      "danish": "Kør ligeud, forbi bageren.",
+      "transliteration": "Kør LIE-jeud, FÖR-bi BA-ge-ren",
+      "category": "Directions",
+      "generated_at": "2026-12-18T14:56:20.233648"
+    },
+    {
+      "english": "Turn right at the big street sign.",
+      "danish": "Drej til højre ved det store skilt.",
+      "transliteration": "DREj til HO-jre VE-d det STO-re skilt",
+      "category": "Directions",
+      "generated_at": "2026-12-18T14:56:20.233660"
+    },
+    {
+      "english": "Keep going, it’s right there.",
+      "danish": "Bliv ved, det ligger lige der.",
+      "transliteration": "BLIV ved, det LIG-ger LIE-ge der",
+      "category": "Directions",
+      "generated_at": "2026-12-18T14:56:20.233662"
     }
   ],
-  "last_updated": "2026-12-18T05:04:14.617141"
+  "last_updated": "2026-12-18T14:56:20.233664"
 }
