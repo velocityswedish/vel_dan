@@ -32735,7 +32735,28 @@
       "transliteration": "BLIV ved, det LIG-ger LIE-ge der",
       "category": "Directions",
       "generated_at": "2026-12-18T14:56:20.233662"
+    },
+    {
+      "english": "Shoulders relaxed, stand back up now.",
+      "danish": "Skuldrene ned, rejs dig op nu.",
+      "transliteration": "Skuldrende ned, rejs dig op nu",
+      "category": "Strength",
+      "generated_at": "2026-12-18T20:28:56.804524"
+    },
+    {
+      "english": "Breathe, loosen your jaw, keep going.",
+      "danish": "Træk vejret, slap kæben af, bliv ved.",
+      "transliteration": "Traek vejret, slap kaeben af, bliv ved",
+      "category": "Strength",
+      "generated_at": "2026-12-18T20:28:56.804540"
+    },
+    {
+      "english": "Tighten up, then let it go.",
+      "danish": "Spænd op, og slip så igen.",
+      "transliteration": "Spaend op, og slip saa igen",
+      "category": "Strength",
+      "generated_at": "2026-12-18T20:28:56.804543"
     }
   ],
-  "last_updated": "2026-12-18T14:56:20.233664"
+  "last_updated": "2026-12-18T20:28:56.804545"
 }
