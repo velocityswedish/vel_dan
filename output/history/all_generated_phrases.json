@@ -32798,7 +32798,28 @@
       "transliteration": "Yei lader skuldrene falde, stille og roligt",
       "category": "Positive Life",
       "generated_at": "2026-12-19T14:02:51.872971"
+    },
+    {
+      "english": "I’d love a coffee right now.",
+      "danish": "Jeg vil gerne have en kaffe nu.",
+      "transliteration": "Jej vil gerne ha en kafe nu",
+      "category": "Food",
+      "generated_at": "2026-12-19T19:45:47.539026"
+    },
+    {
+      "english": "Can I get some water, please?",
+      "danish": "Kan jeg få noget vand, tak?",
+      "transliteration": "Kan jej få noget vand tak",
+      "category": "Food",
+      "generated_at": "2026-12-19T19:45:47.539043"
+    },
+    {
+      "english": "This smells delicious, wow!",
+      "danish": "Det dufter lækkert, wow!",
+      "transliteration": "Det dufter lækkert wow",
+      "category": "Food",
+      "generated_at": "2026-12-19T19:45:47.539044"
     }
   ],
-  "last_updated": "2026-12-19T14:02:51.872972"
+  "last_updated": "2026-12-19T19:45:47.539046"
 }
