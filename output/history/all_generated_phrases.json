@@ -32903,7 +32903,28 @@
       "transliteration": "Kører der en bus til lufthavnen?",
       "category": "Travel",
       "generated_at": "2026-12-21T05:17:52.331904"
+    },
+    {
+      "english": "I’m relieved, that went well.",
+      "danish": "Jeg er lettet, det gik godt.",
+      "transliteration": "Yai er let-tet, det gik godt",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T17:51:15.227772"
+    },
+    {
+      "english": "I’m a bit sad today.",
+      "danish": "Jeg er lidt ked af det i dag.",
+      "transliteration": "Yai er lid ked af det i dag",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T17:51:15.227782"
+    },
+    {
+      "english": "I feel confident about this.",
+      "danish": "Jeg føler mig sikker på det her.",
+      "transliteration": "Yai føler mig si-k(er) på det her",
+      "category": "Emotions",
+      "generated_at": "2026-12-21T17:51:15.227784"
     }
   ],
-  "last_updated": "2026-12-21T05:17:52.331906"
+  "last_updated": "2026-12-21T17:51:15.227786"
 }
