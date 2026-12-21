@@ -32924,7 +32924,28 @@
       "transliteration": "Yai føler mig si-k(er) på det her",
       "category": "Emotions",
       "generated_at": "2026-12-21T17:51:15.227784"
+    },
+    {
+      "english": "You’re looking really sharp today.",
+      "danish": "Du ser rigtig skarp ud i dag.",
+      "transliteration": "Du ser rigtig skarp ud i dag",
+      "category": "Compliments",
+      "generated_at": "2026-12-21T22:58:21.477281"
+    },
+    {
+      "english": "I really like your haircut.",
+      "danish": "Jeg kan virkelig godt lide din frisure.",
+      "transliteration": "Jeg kan virkelig godt lide din frisure",
+      "category": "Compliments",
+      "generated_at": "2026-12-21T22:58:21.477300"
+    },
+    {
+      "english": "That color looks great on you.",
+      "danish": "Den farve klæder dig virkelig godt.",
+      "transliteration": "Den farve klæder dig virkelig godt",
+      "category": "Compliments",
+      "generated_at": "2026-12-21T22:58:21.477302"
     }
   ],
-  "last_updated": "2026-12-21T17:51:15.227786"
+  "last_updated": "2026-12-21T22:58:21.477303"
 }
