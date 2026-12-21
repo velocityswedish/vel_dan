@@ -32882,7 +32882,28 @@
       "transliteration": "Vælg ro, selv når det er kaos.",
       "category": "Wisdom",
       "generated_at": "2026-12-20T19:58:17.688953"
+    },
+    {
+      "english": "Where is the train station, please?",
+      "danish": "Hvor ligger togstationen, undskyld?",
+      "transliteration": "Vor ligger togstationen, undskyld?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T05:17:52.331885"
+    },
+    {
+      "english": "How much is this ticket?",
+      "danish": "Hvad koster billetten, cirka?",
+      "transliteration": "Vad koster billetten, cirka?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T05:17:52.331902"
+    },
+    {
+      "english": "Is there a bus to the airport?",
+      "danish": "Kører der en bus til lufthavnen?",
+      "transliteration": "Kører der en bus til lufthavnen?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T05:17:52.331904"
     }
   ],
-  "last_updated": "2026-12-20T19:58:17.688956"
+  "last_updated": "2026-12-21T05:17:52.331906"
 }
