@@ -32987,7 +32987,28 @@
       "transliteration": "Hvordan gar det hos dig?",
       "category": "Greetings",
       "generated_at": "2026-12-22T15:48:22.891317"
+    },
+    {
+      "english": "Hi, what are your best pastries today?",
+      "danish": "Hej, hvad er der af lækkert i dag?",
+      "transliteration": "Hej, hva’ er der af lækkert i dag?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-22T21:25:24.315917"
+    },
+    {
+      "english": "Do you have oat milk, by any chance?",
+      "danish": "Har I havremælk, måske?",
+      "transliteration": "Har I havremælk, måske?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-22T21:25:24.315934"
+    },
+    {
+      "english": "Could I get an Americano, please?",
+      "danish": "Må jeg få en americano, tak?",
+      "transliteration": "Må jeg få en americano, tak?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-22T21:25:24.315936"
     }
   ],
-  "last_updated": "2026-12-22T15:48:22.891319"
+  "last_updated": "2026-12-22T21:25:24.315938"
 }
