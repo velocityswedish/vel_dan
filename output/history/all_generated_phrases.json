@@ -32966,7 +32966,28 @@
       "transliteration": "Jæj prøver igen, det er ikke noget",
       "category": "Confidence",
       "generated_at": "2026-12-22T06:33:43.235774"
+    },
+    {
+      "english": "Hi, what’s your plan for today?",
+      "danish": "Hej, hvad har du tænkt dig i dag?",
+      "transliteration": "Hej, hva har du taent dig i dag?",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T15:48:22.891304"
+    },
+    {
+      "english": "Good to see you again, seriously.",
+      "danish": "Det er så fedt at se dig igen.",
+      "transliteration": "Det er sa fedt at se dig igen.",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T15:48:22.891315"
+    },
+    {
+      "english": "How’s it going on your end?",
+      "danish": "Hvordan går det hos dig?",
+      "transliteration": "Hvordan gar det hos dig?",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T15:48:22.891317"
     }
   ],
-  "last_updated": "2026-12-22T06:33:43.235777"
+  "last_updated": "2026-12-22T15:48:22.891319"
 }
