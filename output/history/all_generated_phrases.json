@@ -33008,7 +33008,28 @@
       "transliteration": "Må jeg få en americano, tak?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-22T21:25:24.315936"
+    },
+    {
+      "english": "My stomach feels really upset today.",
+      "danish": "Min mave er rigtig urolig i dag.",
+      "transliteration": "Min mave er rigtig urolig i dag",
+      "category": "Health",
+      "generated_at": "2026-12-23T05:50:11.505026"
+    },
+    {
+      "english": "I think I'm coming down with something.",
+      "danish": "Jeg tror, jeg er ved at blive syg.",
+      "transliteration": "Jeg tror, jeg er ved at blive syg",
+      "category": "Health",
+      "generated_at": "2026-12-23T05:50:11.505043"
+    },
+    {
+      "english": "I have a mild fever, I think.",
+      "danish": "Jeg har vist lidt feber.",
+      "transliteration": "Jeg har vist lidt feber",
+      "category": "Health",
+      "generated_at": "2026-12-23T05:50:11.505045"
     }
   ],
-  "last_updated": "2026-12-22T21:25:24.315938"
+  "last_updated": "2026-12-23T05:50:11.505047"
 }
