@@ -33071,7 +33071,28 @@
       "transliteration": "Hold pausen, lyt, og svar med selvtillid",
       "category": "Growth",
       "generated_at": "2026-12-23T21:19:39.608190"
+    },
+    {
+      "english": "We have a reservation for tonight.",
+      "danish": "Vi har en reservation i aften.",
+      "transliteration": "Vi har en reservation i aftan",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T05:53:53.217791"
+    },
+    {
+      "english": "Is there a spot at the bar?",
+      "danish": "Er der en plads i baren?",
+      "transliteration": "Er der en plads i baren",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T05:53:53.217809"
+    },
+    {
+      "english": "Could we have water, please?",
+      "danish": "Kan vi få noget vand, tak?",
+      "transliteration": "Kan vi få noget vand tak",
+      "category": "Restaurant",
+      "generated_at": "2026-12-24T05:53:53.217811"
     }
   ],
-  "last_updated": "2026-12-23T21:19:39.608192"
+  "last_updated": "2026-12-24T05:53:53.217813"
 }
