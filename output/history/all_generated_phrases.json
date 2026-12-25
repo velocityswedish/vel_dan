@@ -33134,7 +33134,28 @@
       "transliteration": "Yeh tilgiver, uden at snakke om det",
       "category": "Forgiveness",
       "generated_at": "2026-12-24T21:16:13.235662"
+    },
+    {
+      "english": "Hi everyone, let’s get going.",
+      "danish": "Hej alle sammen, vi går i gang.",
+      "transliteration": "Héi alé sammen, vi gor i gang",
+      "category": "School",
+      "generated_at": "2026-12-25T05:44:50.791597"
+    },
+    {
+      "english": "Turn to the next page, please.",
+      "danish": "Slå op på den næste side, tak.",
+      "transliteration": "Slå op på den næste si-de, tak",
+      "category": "School",
+      "generated_at": "2026-12-25T05:44:50.791617"
+    },
+    {
+      "english": "Do you understand this part?",
+      "danish": "Forstår I det her stykke?",
+      "transliteration": "Forsår I det heer stykke",
+      "category": "School",
+      "generated_at": "2026-12-25T05:44:50.791619"
     }
   ],
-  "last_updated": "2026-12-24T21:16:13.235664"
+  "last_updated": "2026-12-25T05:44:50.791621"
 }
