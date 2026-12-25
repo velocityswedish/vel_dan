@@ -33155,7 +33155,28 @@
       "transliteration": "Forsår I det heer stykke",
       "category": "School",
       "generated_at": "2026-12-25T05:44:50.791619"
+    },
+    {
+      "english": "Hi, I need help choosing something, please.",
+      "danish": "Hej, jeg skal bruge hjælp til at vælge.",
+      "transliteration": "Hej, je skal bruge hjælp til at vælge",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T15:39:10.179502"
+    },
+    {
+      "english": "Do you sell gift cards here?",
+      "danish": "Sælger I gavekort her?",
+      "transliteration": "Sælger i gavekort her",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T15:39:10.179517"
+    },
+    {
+      "english": "I'm looking for a gift for my sister.",
+      "danish": "Jeg leder efter en gave til min søster.",
+      "transliteration": "Je leder efter en gave til min soster",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T15:39:10.179518"
     }
   ],
-  "last_updated": "2026-12-25T05:44:50.791621"
+  "last_updated": "2026-12-25T15:39:10.179520"
 }
