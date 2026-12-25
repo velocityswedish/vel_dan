@@ -33176,7 +33176,28 @@
       "transliteration": "Je leder efter en gave til min soster",
       "category": "Shopping",
       "generated_at": "2026-12-25T15:39:10.179518"
+    },
+    {
+      "english": "Give me number five, please.",
+      "danish": "Giv mig nummer fem, tak.",
+      "transliteration": "Giv mig nummer fem, tak",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T21:17:44.422382"
+    },
+    {
+      "english": "It's number eight, that's it.",
+      "danish": "Det er nummer otte, færdig.",
+      "transliteration": "Det er nummer otte, færdig",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T21:17:44.422397"
+    },
+    {
+      "english": "I need two, not one.",
+      "danish": "Jeg skal bruge to, ikke én.",
+      "transliteration": "Jeg skal bruge to, ikke én",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T21:17:44.422398"
     }
   ],
-  "last_updated": "2026-12-25T15:39:10.179520"
+  "last_updated": "2026-12-25T21:17:44.422401"
 }
