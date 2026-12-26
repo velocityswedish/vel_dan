@@ -33197,7 +33197,28 @@
       "transliteration": "Jeg skal bruge to, ikke én",
       "category": "Numbers",
       "generated_at": "2026-12-25T21:17:44.422398"
+    },
+    {
+      "english": "I learn Danish, then I feel braver.",
+      "danish": "Jeg lærer dansk, så føler jeg mig modigere.",
+      "transliteration": "Ya learer dans-k, så føler je g mig modi-ere",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T05:40:04.360915"
+    },
+    {
+      "english": "I write a short note, then relax.",
+      "danish": "Jeg skriver en kort note, og så slapper jeg af.",
+      "transliteration": "Ya skriv-er en kort note, og så slapper jeg af",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T05:40:04.360929"
+    },
+    {
+      "english": "I make room for calm, right now.",
+      "danish": "Jeg giver plads til ro, lige nu.",
+      "transliteration": "Ya gever plads til ro, lige nu",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T05:40:04.360931"
     }
   ],
-  "last_updated": "2026-12-25T21:17:44.422401"
+  "last_updated": "2026-12-26T05:40:04.360934"
 }
