@@ -33218,7 +33218,28 @@
       "transliteration": "Ya gever plads til ro, lige nu",
       "category": "Purpose",
       "generated_at": "2026-12-26T05:40:04.360931"
+    },
+    {
+      "english": "I get up, slowly, before the rush.",
+      "danish": "Jeg står op stille og roligt, først.",
+      "transliteration": "Yai står op stille og roligt, først.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T14:51:50.755665"
+    },
+    {
+      "english": "I open the curtains and let in light.",
+      "danish": "Jeg trækker gardinerne fra, og får lys.",
+      "transliteration": "Yai trækker gardinerne fra, og får lys.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T14:51:50.755677"
+    },
+    {
+      "english": "I make coffee, then I take a breath.",
+      "danish": "Jeg laver kaffe, og puster ud.",
+      "transliteration": "Yai laver kaffe, og puster ud.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T14:51:50.755679"
     }
   ],
-  "last_updated": "2026-12-26T05:40:04.360934"
+  "last_updated": "2026-12-26T14:51:50.755681"
 }
