@@ -33239,7 +33239,28 @@
       "transliteration": "Yai laver kaffe, og puster ud.",
       "category": "Daily Routine",
       "generated_at": "2026-12-26T14:51:50.755679"
+    },
+    {
+      "english": "I’m thankful for your help today.",
+      "danish": "Jeg er taknemmelig for din hjælp i dag.",
+      "transliteration": "Jeg er tak-nem-melig for din hjælp i dag.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T20:05:41.503096"
+    },
+    {
+      "english": "Thank you, that call made my day.",
+      "danish": "Tak, den samtale gjorde min dag.",
+      "transliteration": "Tak, den sam-ta-le gjorde min dag.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T20:05:41.503112"
+    },
+    {
+      "english": "I appreciate you listening to me.",
+      "danish": "Jeg sætter pris på, at du lytter.",
+      "transliteration": "Jeg sæt-ter pris på, at du lyt-ter.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T20:05:41.503114"
     }
   ],
-  "last_updated": "2026-12-26T14:51:50.755681"
+  "last_updated": "2026-12-26T20:05:41.503116"
 }
