@@ -33302,7 +33302,28 @@
       "transliteration": "Hold brystet åbent, gå fremad.",
       "category": "Strength",
       "generated_at": "2026-12-27T15:17:09.415351"
+    },
+    {
+      "english": "Let it rest, it will sort itself out.",
+      "danish": "Lad det ligge, det ordner sig nok.",
+      "transliteration": "Lad det ligge, det ordner sig nok",
+      "category": "Patience",
+      "generated_at": "2026-12-27T20:35:56.258074"
+    },
+    {
+      "english": "Give it time, du kan ikke styre det.",
+      "danish": "Giv det tid, du kan ikke styre det.",
+      "transliteration": "Giv det tid, du kan ikke styre det",
+      "category": "Patience",
+      "generated_at": "2026-12-27T20:35:56.258090"
+    },
+    {
+      "english": "Takes a moment, then it clicks into place.",
+      "danish": "Det tager lige et øjeblik, så sidder det.",
+      "transliteration": "Det tager lige et øjeblik, så sidder det",
+      "category": "Patience",
+      "generated_at": "2026-12-27T20:35:56.258093"
     }
   ],
-  "last_updated": "2026-12-27T15:17:09.415353"
+  "last_updated": "2026-12-27T20:35:56.258095"
 }
