@@ -33260,7 +33260,28 @@
       "transliteration": "Jeg sæt-ter pris på, at du lyt-ter.",
       "category": "Gratitude",
       "generated_at": "2026-12-26T20:05:41.503114"
+    },
+    {
+      "english": "Where is the nearest train station, please?",
+      "danish": "Hvor ligger nærmeste togstation, undskyld?",
+      "transliteration": "Vor ligger næ r’meste tog-sta-sjon, un dshøld",
+      "category": "Work",
+      "generated_at": "2026-12-27T05:30:32.206585"
+    },
+    {
+      "english": "I’d like a coffee, please.",
+      "danish": "Jeg vil gerne have en kaffe, tak.",
+      "transliteration": "Je vil gerne ha-ve en kaf-fe, tak",
+      "category": "Work",
+      "generated_at": "2026-12-27T05:30:32.206597"
+    },
+    {
+      "english": "Do you take card payments?",
+      "danish": "Tager I imod kortbetalinger?",
+      "transliteration": "Ta-ger I imot kort betaa-lin-ger",
+      "category": "Work",
+      "generated_at": "2026-12-27T05:30:32.206599"
     }
   ],
-  "last_updated": "2026-12-26T20:05:41.503116"
+  "last_updated": "2026-12-27T05:30:32.206601"
 }
