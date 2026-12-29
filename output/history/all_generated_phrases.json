@@ -33407,7 +33407,28 @@
       "transliteration": "Jeg sænker tempoet, og tager styringen.",
       "category": "Balance",
       "generated_at": "2026-12-29T07:40:56.065985"
+    },
+    {
+      "english": "I’ll taste this, just a bit.",
+      "danish": "Jeg smager lige på det her.",
+      "transliteration": "Jej smager li-e på det her.",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:28:55.236401"
+    },
+    {
+      "english": "Are the fries extra, or included?",
+      "danish": "Er pommes frites ekstra, eller med?",
+      "transliteration": "Er pomb fryes ekstra, eller med?",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:28:55.236414"
+    },
+    {
+      "english": "Could we get ketchup on the side?",
+      "danish": "Kan vi få ketchup ved siden af?",
+      "transliteration": "Kan vi få ketchup ved si-den af?",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:28:55.236416"
     }
   ],
-  "last_updated": "2026-12-29T07:40:56.065987"
+  "last_updated": "2026-12-29T16:28:55.236417"
 }
