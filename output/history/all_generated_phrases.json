@@ -33365,7 +33365,28 @@
       "transliteration": "Ingen drama, jeg prøver igen i dag",
       "category": "Perseverance",
       "generated_at": "2026-12-28T18:55:05.635048"
+    },
+    {
+      "english": "I’m so glad we’re friends.",
+      "danish": "Jeg er så glad for, at vi er venner.",
+      "transliteration": "Yea er så glad for, at ve er venner",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T00:37:12.991119"
+    },
+    {
+      "english": "Thanks for listening to me.",
+      "danish": "Tak fordi du lytter til mig.",
+      "transliteration": "Tak fordi du lytter til mig",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T00:37:12.991131"
+    },
+    {
+      "english": "You make me feel understood.",
+      "danish": "Du får mig til at føle mig forstået.",
+      "transliteration": "Du far mig til at føle mig forstået",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T00:37:12.991133"
     }
   ],
-  "last_updated": "2026-12-28T18:55:05.635050"
+  "last_updated": "2026-12-29T00:37:12.991135"
 }
