@@ -33491,7 +33491,28 @@
       "transliteration": "Jeh ved ikke rigtig, hvad jeh føler",
       "category": "Emotions",
       "generated_at": "2026-12-30T15:59:42.452042"
+    },
+    {
+      "english": "Sorry, I took your seat.",
+      "danish": "Undskyld, jeg satte mig i din plads.",
+      "transliteration": "Undskyld, jeg satte mig i din plads.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T22:00:51.840474"
+    },
+    {
+      "english": "Sorry, I said that wrong.",
+      "danish": "Undskyld, jeg fik sagt det forkert.",
+      "transliteration": "Undskyld, jeg fik sagt det forkert.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T22:00:51.840490"
+    },
+    {
+      "english": "Sorry, I grabbed the wrong thing.",
+      "danish": "Undskyld, jeg tog den forkerte ting.",
+      "transliteration": "Undskyld, jeg tog den forkerte ting.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-30T22:00:51.840491"
     }
   ],
-  "last_updated": "2026-12-30T15:59:42.452044"
+  "last_updated": "2026-12-30T22:00:51.840493"
 }
