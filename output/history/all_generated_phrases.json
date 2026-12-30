@@ -33470,7 +33470,28 @@
       "transliteration": "Sig det lige ud, men bliv blød.",
       "category": "Wisdom",
       "generated_at": "2026-12-30T06:00:20.631419"
+    },
+    {
+      "english": "I’m feeling great right now, honestly.",
+      "danish": "Jeg har det virkelig godt lige nu.",
+      "transliteration": "Jeh har deh virkeligt godt lige nu",
+      "category": "Emotions",
+      "generated_at": "2026-12-30T15:59:42.452022"
+    },
+    {
+      "english": "I’m a little stressed out today.",
+      "danish": "Jeg er lidt presset i dag.",
+      "transliteration": "Jeh er lidt presset i dag",
+      "category": "Emotions",
+      "generated_at": "2026-12-30T15:59:42.452040"
+    },
+    {
+      "english": "I’m not sure how I feel.",
+      "danish": "Jeg ved ikke rigtig, hvad jeg føler.",
+      "transliteration": "Jeh ved ikke rigtig, hvad jeh føler",
+      "category": "Emotions",
+      "generated_at": "2026-12-30T15:59:42.452042"
     }
   ],
-  "last_updated": "2026-12-30T06:00:20.631421"
+  "last_updated": "2026-12-30T15:59:42.452044"
 }
