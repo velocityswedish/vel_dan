@@ -33512,7 +33512,28 @@
       "transliteration": "Undskyld, jeg tog den forkerte ting.",
       "category": "Apologizing",
       "generated_at": "2026-12-30T22:00:51.840491"
+    },
+    {
+      "english": "Can I get a map, please?",
+      "danish": "Kan jeg få et kort, tak?",
+      "transliteration": "Kan jeg få et kort, tak?",
+      "category": "Travel",
+      "generated_at": "2026-12-31T06:46:04.501440"
+    },
+    {
+      "english": "Which way to the city center?",
+      "danish": "Hvor er der vej til centrum?",
+      "transliteration": "Vor er der vej til sentrum?",
+      "category": "Travel",
+      "generated_at": "2026-12-31T06:46:04.501453"
+    },
+    {
+      "english": "Is there a pharmacy nearby?",
+      "danish": "Er der et apotek i nærheden?",
+      "transliteration": "Er der et apotek i nærheden?",
+      "category": "Travel",
+      "generated_at": "2026-12-31T06:46:04.501455"
     }
   ],
-  "last_updated": "2026-12-30T22:00:51.840493"
+  "last_updated": "2026-12-31T06:46:04.501457"
 }
