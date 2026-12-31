@@ -33533,7 +33533,28 @@
       "transliteration": "Er der et apotek i nærheden?",
       "category": "Travel",
       "generated_at": "2026-12-31T06:46:04.501455"
+    },
+    {
+      "english": "It’s six sharp, so be ready.",
+      "danish": "Klokken er seks præcis, vær klar.",
+      "transliteration": "Klokken er seks præcis, vær klar.",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:19:14.199774"
+    },
+    {
+      "english": "We’re meeting at eight o’clock.",
+      "danish": "Vi ses klokken otte.",
+      "transliteration": "Vi ses klokken otte.",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:19:14.199790"
+    },
+    {
+      "english": "The train leaves in ten minutes.",
+      "danish": "Toget kører om ti minutter.",
+      "transliteration": "Toget kører om ti minutter.",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:19:14.199792"
     }
   ],
-  "last_updated": "2026-12-31T06:46:04.501457"
+  "last_updated": "2026-12-31T16:19:14.199794"
 }
