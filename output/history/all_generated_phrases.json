@@ -33554,7 +33554,28 @@
       "transliteration": "Toget kører om ti minutter.",
       "category": "Time",
       "generated_at": "2026-12-31T16:19:14.199792"
+    },
+    {
+      "english": "Looks like rain is on the way.",
+      "danish": "Det ligner, at det regner snart.",
+      "transliteration": "Det ligner, at det regner snart.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T21:50:39.704085"
+    },
+    {
+      "english": "I can see clouds building up.",
+      "danish": "Jeg kan se skyerne bygger sig op.",
+      "transliteration": "Jeg kan se skyerne bygger sig op.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T21:50:39.704101"
+    },
+    {
+      "english": "It’s windy out, hold on tight.",
+      "danish": "Der er meget blæst, pas på.",
+      "transliteration": "Der er meget blæst, pas på.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T21:50:39.704102"
     }
   ],
-  "last_updated": "2026-12-31T16:19:14.199794"
+  "last_updated": "2026-12-31T21:50:39.704104"
 }
