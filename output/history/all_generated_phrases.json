@@ -33596,7 +33596,28 @@
       "transliteration": "Selv mit rod kan blive til håb.",
       "category": "Hope",
       "generated_at": "2027-01-01T06:34:19.676990"
+    },
+    {
+      "english": "You’re so easy to be around.",
+      "danish": "Du er virkelig nem at være sammen med.",
+      "transliteration": "Du er rejel nem at være sammen med",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T16:35:45.333052"
+    },
+    {
+      "english": "You’ve got a great sense of humor.",
+      "danish": "Du har virkelig en god humor.",
+      "transliteration": "Du har rejel en god humor",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T16:35:45.333069"
+    },
+    {
+      "english": "You look happy today, for real.",
+      "danish": "Du ser virkelig glad ud i dag.",
+      "transliteration": "Du ser rejel glad ud i dag",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T16:35:45.333070"
     }
   ],
-  "last_updated": "2027-01-01T06:34:19.676992"
+  "last_updated": "2027-01-01T16:35:45.333072"
 }
