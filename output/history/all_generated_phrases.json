@@ -33575,7 +33575,28 @@
       "transliteration": "Der er meget blæst, pas på.",
       "category": "Weather",
       "generated_at": "2026-12-31T21:50:39.704102"
+    },
+    {
+      "english": "I let hope in, just a bit.",
+      "danish": "Jeg lukker håbet ind, bare lidt.",
+      "transliteration": "Ieg lukker ha-bet ind, ba-re lidt.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T06:34:19.676973"
+    },
+    {
+      "english": "I choose a kinder thought, right now.",
+      "danish": "Jeg vælger en mere venlig tanke, lige nu.",
+      "transliteration": "Ieg vælger en me-re ven-lig tan-ke, li-ge nu.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T06:34:19.676989"
+    },
+    {
+      "english": "Even my mess can become hope.",
+      "danish": "Selv mit rod kan blive til håb.",
+      "transliteration": "Selv mit rod kan blive til håb.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T06:34:19.676990"
     }
   ],
-  "last_updated": "2026-12-31T21:50:39.704104"
+  "last_updated": "2027-01-01T06:34:19.676992"
 }
