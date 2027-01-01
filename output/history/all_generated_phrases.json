@@ -33617,7 +33617,28 @@
       "transliteration": "Du ser rejel glad ud i dag",
       "category": "Compliments",
       "generated_at": "2027-01-01T16:35:45.333070"
+    },
+    {
+      "english": "Did you brush your teeth, honey?",
+      "danish": "Har du børstet tænder, skat?",
+      "transliteration": "Har du børstet tænder, skat?",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:10:23.954043"
+    },
+    {
+      "english": "Turn off the TV, please, now.",
+      "danish": "Sluk lige for tv'et, tak, nu.",
+      "transliteration": "Sluk li-ge for tv'et, tak, nu.",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:10:23.954059"
+    },
+    {
+      "english": "Shoes off here, okay?",
+      "danish": "Få skoene af her, okay?",
+      "transliteration": "Få skoene af her, okay?",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:10:23.954060"
     }
   ],
-  "last_updated": "2027-01-01T16:35:45.333072"
+  "last_updated": "2027-01-01T22:10:23.954063"
 }
