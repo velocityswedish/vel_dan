@@ -33638,7 +33638,28 @@
       "transliteration": "Få skoene af her, okay?",
       "category": "Family",
       "generated_at": "2027-01-01T22:10:23.954060"
+    },
+    {
+      "english": "Hey, how’s it going with you?",
+      "danish": "Hej, hvordan går det med dig?",
+      "transliteration": "Hey, hvordan går det med dig?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-02T05:53:34.027514"
+    },
+    {
+      "english": "What’s the plan for today?",
+      "danish": "Hvad er planen for i dag?",
+      "transliteration": "Hvad er planen for i dag?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-02T05:53:34.027529"
+    },
+    {
+      "english": "How’s your week treating you?",
+      "danish": "Hvordan har din uge været?",
+      "transliteration": "Hvordan har din uge været?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-02T05:53:34.027531"
     }
   ],
-  "last_updated": "2027-01-01T22:10:23.954063"
+  "last_updated": "2027-01-02T05:53:34.027533"
 }
