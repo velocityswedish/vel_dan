@@ -33659,7 +33659,28 @@
       "transliteration": "Hvordan har din uge været?",
       "category": "Small Talk",
       "generated_at": "2027-01-02T05:53:34.027531"
+    },
+    {
+      "english": "I forgive you, and I move on.",
+      "danish": "Jeg tilgiver dig, og jeg går videre.",
+      "transliteration": "Yai tilgiver du, og yai gãr vider",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T15:17:25.294484"
+    },
+    {
+      "english": "I stop holding it against you.",
+      "danish": "Jeg holder op med at holde det imod dig.",
+      "transliteration": "Yai holdur op med at hold der imod dig",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T15:17:25.294496"
+    },
+    {
+      "english": "I give slip, uden at glemme det.",
+      "danish": "Jeg slipper det, uden at glemme.",
+      "transliteration": "Yai slipper det, uden at glemme",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T15:17:25.294498"
     }
   ],
-  "last_updated": "2027-01-02T05:53:34.027533"
+  "last_updated": "2027-01-02T15:17:25.294501"
 }
